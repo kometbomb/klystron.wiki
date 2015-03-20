@@ -1,6 +1,6 @@
 # Creating bundles #
 
-_makebundle_ is used to package multiple files in one data container (called a [bundle](Bundle.md)). E.g. a font is a bundle of an image file and a text file with the character map. The bundles can be accessed in random fashion. The bundle can contain more bundles.
+_makebundle_ is used to package multiple files in one data container (called a [[bundle]]). E.g. a font is a bundle of an image file and a text file with the character map. The bundles can be accessed in random fashion. The bundle can contain more bundles.
 
 For example, a klystron font is a bundle of the following directory structure:
 
