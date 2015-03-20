@@ -4,7 +4,7 @@ Download here: [libksnd.zip](https://dl.dropboxusercontent.com/u/1190319/libksnd
 
 ## Notes ##
 
-  * See [ksnd.h](http://code.google.com/p/klystron/source/browse/trunk/src/lib/ksnd.h) for the API.
+  * See [ksnd.h](https://github.com/kometbomb/klystron/blob/master/src/lib/ksnd.h) for the API.
   * Link with libksnd.a for DLL use (needs ksnd.dll)
   * Link with libksndstatic.a for static use (no external dlls needed) - note: you need to link with winmm since it uses Windows waveout stuff
   * You can also include the song as data and use `KSND_LoadSongFromMemory()` to load the song
